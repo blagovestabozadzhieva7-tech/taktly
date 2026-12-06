@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preise und Tarife – Taktly</title>
+  <meta name="description" content="Tarife von Taktly: Free, Team, Business und Enterprise.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="img/logo.svg" width="160" height="48" alt="Taktly – zur Startseite"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="produkt.html">Produkt</a></li>
+        <li><a href="preise.html" aria-current="page">Preise</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="warenkorb.html">Warenkorb <span class="cart-count" id="cart-count" aria-hidden="true">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="global-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <main id="main" tabindex="-1">
+
+    <div class="wrap">
+      <h1>Preise und Tarife</h1>
+      <p>Alle Preise verstehen sich netto zuzüglich 20 % Umsatzsteuer. Unser Angebot richtet sich ausschließlich an Unternehmen. 14 Tage kostenlos testen, ohne Zahlungsdaten.</p>
+
+      <fieldset>
+        <legend>Abrechnungszeitraum</legend>
+        <div class="radio"><input type="radio" name="period" id="period-m" value="monthly" checked><label for="period-m">Monatlich (monatlich kündbar)</label></div>
+        <div class="radio"><input type="radio" name="period" id="period-y" value="yearly"><label for="period-y">Jährlich (2 Monate gratis)</label></div>
+      </fieldset>
+
+      <div id="cart-status" class="status" role="status" aria-live="polite"></div>
+
+      <div class="grid">
+        <section class="card" aria-labelledby="plan-free">
+          <h2 id="plan-free">Free</h2>
+          <p class="price" data-plan-price="free">0 €</p>
+          <p>Bis 5 Mitarbeitende</p>
+          <ul><li>Dienstplan</li><li>Mitarbeiter-App</li><li>1 Standort</li></ul>
+          <button type="button" data-add-plan="free">Free wählen</button>
+        </section>
+        <section class="card" aria-labelledby="plan-team">
+          <h2 id="plan-team">Team</h2>
+          <p class="price" data-plan-price="team">39 €</p>
+          <p>Bis 25 Mitarbeitende</p>
+          <ul><li>Alles aus Free</li><li>Zeiterfassung</li><li>Urlaubsverwaltung</li><li>Schichttausch</li></ul>
+          <button type="button" data-add-plan="team">Team in den Warenkorb</button>
+        </section>
+        <section class="card highlight" aria-labelledby="plan-business">
+          <span class="tag">Beliebteste Wahl</span>
+          <h2 id="plan-business">Business</h2>
+          <p class="price" data-plan-price="business">99 €</p>
+          <p>Bis 75 Mitarbeitende</p>
+          <ul><li>Alles aus Team</li><li>Automatische Planung</li><li>Mehrere Standorte</li><li>Lohn-Export (DATEV/BMD)</li><li>Auswertungen</li></ul>
+          <button type="button" data-add-plan="business">Business in den Warenkorb</button>
+        </section>
+        <section class="card" aria-labelledby="plan-ent">
+          <h2 id="plan-ent">Enterprise</h2>
+          <p class="price">auf Anfrage</p>
+          <p>Ab 76 Mitarbeitenden</p>
+          <ul><li>Alles aus Business</li><li>Programmierschnittstelle (API)</li><li>Single Sign-on</li><li>Persönliche Ansprechperson</li></ul>
+          <a class="btn btn-secondary" href="kontakt.html">Angebot anfragen<span class="visually-hidden"> für Enterprise</span></a>
+        </section>
+      </div>
+
+      <h2>Zusatzprodukte</h2>
+      <div class="grid">
+        <section class="card" aria-labelledby="add-setup">
+          <h3 id="add-setup">Einrichtungspaket</h3>
+          <p class="price">199 € <small>einmalig, netto</small></p>
+          <p>Wir importieren Ihre Mitarbeiterdaten und legen Planvorlagen an.</p>
+          <button type="button" data-add-addon="setup">In den Warenkorb<span class="visually-hidden">: Einrichtungspaket</span></button>
+        </section>
+        <section class="card" aria-labelledby="add-training">
+          <h3 id="add-training">Online-Schulung</h3>
+          <p class="price">149 € <small>einmalig, netto</small></p>
+          <p>Zwei Stunden Live-Schulung für Ihre Führungskräfte.</p>
+          <button type="button" data-add-addon="training">In den Warenkorb<span class="visually-hidden">: Online-Schulung</span></button>
+        </section>
+        <section class="card" aria-labelledby="add-terminal">
+          <h3 id="add-terminal">Terminal-Lizenz</h3>
+          <p class="price">9 € <small>pro Monat und Gerät, netto</small></p>
+          <p>Ein zusätzliches Tablet als Stempeluhr für Ihren Standort.</p>
+          <button type="button" data-add-addon="terminal">In den Warenkorb<span class="visually-hidden">: Terminal-Lizenz</span></button>
+        </section>
+      </div>
+      <p>Mit dem Kauf erwerben Sie ein Nutzungsrecht gemäß unseren <a href="lizenz.html">Lizenzbedingungen</a>.</p>
+      <p><a class="btn" href="warenkorb.html">Zum Warenkorb</a></p>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Rechtliches">
+        <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+        <li><button type="button" class="btn-link" id="open-cookie-settings">Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Taktly Software GmbH, Musterstraße 12/3, 1070 Wien, Österreich</p>
+      <p>Fiktives Unternehmen – erstellt im Rahmen einer Lehrveranstaltung an der TU Wien. Alle Bestellvorgänge sind simuliert.</p>
+    </div>
+  </footer>
+</body>
+</html>

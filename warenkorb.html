@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warenkorb – Taktly</title>
+  <meta name="description" content="Ihr Warenkorb bei Taktly.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="img/logo.svg" width="160" height="48" alt="Taktly – zur Startseite"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="produkt.html">Produkt</a></li>
+        <li><a href="preise.html">Preise</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="warenkorb.html" aria-current="page">Warenkorb <span class="cart-count" id="cart-count" aria-hidden="true">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="global-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <main id="main" tabindex="-1">
+
+    <div class="wrap">
+      <h1 tabindex="-1">Warenkorb</h1>
+      <div id="cart-status" class="status" role="status" aria-live="polite"></div>
+      <div id="cart"><p>Warenkorb wird geladen …</p></div>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Rechtliches">
+        <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+        <li><button type="button" class="btn-link" id="open-cookie-settings">Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Taktly Software GmbH, Musterstraße 12/3, 1070 Wien, Österreich</p>
+      <p>Fiktives Unternehmen – erstellt im Rahmen einer Lehrveranstaltung an der TU Wien. Alle Bestellvorgänge sind simuliert.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kasse – Taktly</title>
+  <meta name="description" content="Bestellung abschließen.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="img/logo.svg" width="160" height="48" alt="Taktly – zur Startseite"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="produkt.html">Produkt</a></li>
+        <li><a href="preise.html">Preise</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="warenkorb.html">Warenkorb <span class="cart-count" id="cart-count" aria-hidden="true">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="global-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <main id="main" tabindex="-1">
+
+    <div class="wrap">
+      <h1>Kasse</h1>
+      <p class="note">Demo-Shop: Es wird keine echte Bestellung ausgelöst und keine Zahlung durchgeführt.</p>
+      <h2>Ihre Bestellung</h2>
+      <div id="order-summary"></div>
+
+      <form id="checkout-form" novalidate>
+        <p>Felder mit dem Hinweis „Pflichtfeld“ müssen ausgefüllt werden.</p>
+        <fieldset>
+          <legend>Rechnungsdaten</legend>
+          <div class="field"><label for="co-company">Firmenname <span class="req">(Pflichtfeld)</span></label>
+            <input type="text" id="co-company" autocomplete="organization" data-required="Bitte geben Sie den Firmennamen ein."></div>
+          <div class="field"><label for="co-first">Vorname <span class="req">(Pflichtfeld)</span></label>
+            <input type="text" id="co-first" autocomplete="given-name" data-required="Bitte geben Sie Ihren Vornamen ein."></div>
+          <div class="field"><label for="co-last">Nachname <span class="req">(Pflichtfeld)</span></label>
+            <input type="text" id="co-last" autocomplete="family-name" data-required="Bitte geben Sie Ihren Nachnamen ein."></div>
+          <div class="field"><label for="co-email">E-Mail-Adresse <span class="req">(Pflichtfeld)</span></label>
+            <span class="hint" id="co-email-hint">An diese Adresse senden wir die Rechnung.</span>
+            <input type="email" id="co-email" autocomplete="email" aria-describedby="co-email-hint" data-required="Bitte geben Sie Ihre E-Mail-Adresse ein."></div>
+          <div class="field"><label for="co-street">Straße und Hausnummer <span class="req">(Pflichtfeld)</span></label>
+            <input type="text" id="co-street" autocomplete="street-address" data-required="Bitte geben Sie Straße und Hausnummer ein."></div>
+          <div class="field"><label for="co-zip">Postleitzahl <span class="req">(Pflichtfeld)</span></label>
+            <input type="text" id="co-zip" inputmode="numeric" autocomplete="postal-code" data-required="Bitte geben Sie die Postleitzahl ein." data-pattern="^[0-9]{4,5}$" data-pattern-msg="Die Postleitzahl muss aus 4 oder 5 Ziffern bestehen."></div>
+          <div class="field"><label for="co-city">Ort <span class="req">(Pflichtfeld)</span></label>
+            <input type="text" id="co-city" autocomplete="address-level2" data-required="Bitte geben Sie den Ort ein."></div>
+          <div class="field"><label for="co-country">Land</label>
+            <select id="co-country" autocomplete="country-name">
+              <option>Österreich</option><option>Deutschland</option><option>Schweiz</option>
+            </select></div>
+          <div class="field"><label for="co-uid">UID-Nummer <span class="req">(optional)</span></label>
+            <span class="hint" id="co-uid-hint">Beispiel: ATU12345678</span>
+            <input type="text" id="co-uid" aria-describedby="co-uid-hint"></div>
+        </fieldset>
+
+        <fieldset data-required-group="Bitte wählen Sie eine Zahlungsart.">
+          <legend>Zahlungsart <span class="req">(Pflichtfeld)</span></legend>
+          <div class="radio"><input type="radio" name="pay" id="pay-sepa" value="sepa"><label for="pay-sepa">SEPA-Lastschrift</label></div>
+          <div class="radio"><input type="radio" name="pay" id="pay-card" value="card"><label for="pay-card">Kreditkarte</label></div>
+          <div class="radio"><input type="radio" name="pay" id="pay-paypal" value="paypal"><label for="pay-paypal">PayPal</label></div>
+          <div class="radio"><input type="radio" name="pay" id="pay-invoice" value="invoice"><label for="pay-invoice">Rechnung <span id="pay-invoice-hint"></span></label></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Bestätigungen</legend>
+          <div class="check"><input type="checkbox" id="co-b2b" data-required="Bitte bestätigen Sie, dass Sie als Unternehmen bestellen.">
+            <label for="co-b2b">Ich bestelle als Unternehmer im Sinne des § 1 KSchG (nicht als Verbraucher). <span class="req">(Pflichtfeld)</span></label></div>
+          <div class="check"><input type="checkbox" id="co-license" data-required="Bitte akzeptieren Sie die Lizenzbedingungen.">
+            <label for="co-license">Ich habe die <a href="lizenz.html">Lizenzbedingungen</a> gelesen und akzeptiere sie. <span class="req">(Pflichtfeld)</span></label></div>
+          <p>Informationen zur Verarbeitung Ihrer Daten finden Sie in unserer <a href="datenschutz.html#bestellung">Datenschutzerklärung</a>.</p>
+        </fieldset>
+
+        <button type="submit">Zahlungspflichtig bestellen</button>
+      </form>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Rechtliches">
+        <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+        <li><button type="button" class="btn-link" id="open-cookie-settings">Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Taktly Software GmbH, Musterstraße 12/3, 1070 Wien, Österreich</p>
+      <p>Fiktives Unternehmen – erstellt im Rahmen einer Lehrveranstaltung an der TU Wien. Alle Bestellvorgänge sind simuliert.</p>
+    </div>
+  </footer>
+</body>
+</html>

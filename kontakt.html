@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Taktly</title>
+  <meta name="description" content="So erreichen Sie Taktly.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="img/logo.svg" width="160" height="48" alt="Taktly – zur Startseite"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="produkt.html">Produkt</a></li>
+        <li><a href="preise.html">Preise</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        <li><a href="warenkorb.html">Warenkorb <span class="cart-count" id="cart-count" aria-hidden="true">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="global-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <main id="main" tabindex="-1">
+
+    <div class="wrap">
+      <h1>Kontakt</h1>
+      <div class="grid">
+        <section class="card" aria-labelledby="k-direct">
+          <h2 id="k-direct">So erreichen Sie uns</h2>
+          <p><strong>Taktly Software GmbH</strong><br>Musterstraße 12/3<br>1070 Wien<br>Österreich</p>
+          <p>Telefon: <a href="tel:+4310000000">+43 1 000 00 00</a><br>E-Mail: <a href="mailto:hallo@taktly.example">hallo@taktly.example</a></p>
+          <p>Support erreichbar: Montag bis Freitag, 9 bis 17 Uhr</p>
+          <p>Anfahrt: U3, Station Neubaugasse (ca. 3 Minuten zu Fuß). Das Büro ist barrierefrei mit Lift erreichbar.</p>
+        </section>
+      </div>
+
+      <h2>Kontaktformular</h2>
+      <form id="contact-form" novalidate>
+        <p>Felder mit dem Hinweis „Pflichtfeld“ müssen ausgefüllt werden.</p>
+        <div class="field"><label for="c-name">Name <span class="req">(Pflichtfeld)</span></label>
+          <input type="text" id="c-name" autocomplete="name" data-required="Bitte geben Sie Ihren Namen ein."></div>
+        <div class="field"><label for="c-email">E-Mail-Adresse <span class="req">(Pflichtfeld)</span></label>
+          <input type="email" id="c-email" autocomplete="email" data-required="Bitte geben Sie Ihre E-Mail-Adresse ein."></div>
+        <div class="field"><label for="c-topic">Anliegen</label>
+          <select id="c-topic">
+            <option>Allgemeine Frage</option><option>Angebot Enterprise</option><option>Technischer Support</option>
+            <option>Barrierefreiheit melden</option><option>Datenschutzanfrage</option>
+          </select></div>
+        <div class="field"><label for="c-msg">Nachricht <span class="req">(Pflichtfeld)</span></label>
+          <textarea id="c-msg" data-required="Bitte geben Sie eine Nachricht ein."></textarea></div>
+        <p class="hint">Wir verwenden Ihre Angaben nur, um Ihre Anfrage zu beantworten. Mehr dazu in der <a href="datenschutz.html#kontakt">Datenschutzerklärung</a>.</p>
+        <button type="submit">Nachricht senden</button>
+      </form>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Rechtliches">
+        <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+        <li><button type="button" class="btn-link" id="open-cookie-settings">Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Taktly Software GmbH, Musterstraße 12/3, 1070 Wien, Österreich</p>
+      <p>Fiktives Unternehmen – erstellt im Rahmen einer Lehrveranstaltung an der TU Wien. Alle Bestellvorgänge sind simuliert.</p>
+    </div>
+  </footer>
+</body>
+</html>

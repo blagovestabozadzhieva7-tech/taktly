@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funktionen – Taktly</title>
+  <meta name="description" content="Alle Funktionen von Taktly im Überblick.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="img/logo.svg" width="160" height="48" alt="Taktly – zur Startseite"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="produkt.html" aria-current="page">Produkt</a></li>
+        <li><a href="preise.html">Preise</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="warenkorb.html">Warenkorb <span class="cart-count" id="cart-count" aria-hidden="true">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="global-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <main id="main" tabindex="-1">
+
+    <div class="wrap">
+      <h1>Funktionen von Taktly</h1>
+      <p>Taktly läuft im Browser (Software as a Service). Für Mitarbeitende gibt es eine App für iOS und Android.</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Funktionsumfang</caption>
+          <thead><tr><th scope="col">Bereich</th><th scope="col">Funktionen</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-plan"></use></svg>Dienstplanung</th><td>Dienstplan per Drag &amp; Drop, Vorlagen für wiederkehrende Wochen, Planung über mehrere Standorte</td></tr>
+            <tr><th scope="row"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-auto"></use></svg>Automatische Planung</th><td>Planvorschläge unter Berücksichtigung von Verfügbarkeiten, Qualifikationen, Ruhezeiten und Höchstarbeitszeiten nach dem Arbeitszeitgesetz</td></tr>
+            <tr><th scope="row"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-app"></use></svg>Mitarbeiter-App</th><td>Schichten ansehen und tauschen, Urlaub und Krankmeldungen einreichen, Push-Benachrichtigungen</td></tr>
+            <tr><th scope="row"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-time"></use></svg>Zeiterfassung</th><td>Ein- und Ausstempeln per App oder Tablet-Terminal, Pausenerfassung, Überstundenkonto</td></tr>
+            <tr><th scope="row"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-absence"></use></svg>Abwesenheiten</th><td>Urlaubsanträge mit Genehmigung, Resturlaub, Teamkalender</td></tr>
+            <tr><th scope="row"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-report"></use></svg>Auswertungen</th><td>Personalkosten je Standort, Soll-Ist-Vergleich, Export als CSV oder PDF</td></tr>
+            <tr><th scope="row"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-api"></use></svg>Schnittstellen</th><td>Export für die Lohnverrechnung (DATEV- und BMD-Format), Anbindung an Kassensysteme</td></tr>
+            <tr><th scope="row"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-shield"></use></svg>Datenschutz</th><td>DSGVO-konform, Hosting in Rechenzentren in der EU, Berechtigungen nach Rollen</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Systemvoraussetzungen</h2>
+      <ul>
+        <li>Web-App: aktuelle Version von Firefox, Chrome, Edge oder Safari</li>
+        <li>Mitarbeiter-App: iOS ab Version 17, Android ab Version 12</li>
+        <li>Barrierefreiheit: Bedienung per Tastatur und Screenreader (siehe <a href="barrierefreiheit.html">Barrierefreiheitserklärung</a>)</li>
+      </ul>
+      <p><a class="btn" href="preise.html">Zu den Tarifen</a></p>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Rechtliches">
+        <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+        <li><button type="button" class="btn-link" id="open-cookie-settings">Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Taktly Software GmbH, Musterstraße 12/3, 1070 Wien, Österreich</p>
+      <p>Fiktives Unternehmen – erstellt im Rahmen einer Lehrveranstaltung an der TU Wien. Alle Bestellvorgänge sind simuliert.</p>
+    </div>
+  </footer>
+</body>
+</html>

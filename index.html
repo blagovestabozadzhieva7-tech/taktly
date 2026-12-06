@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dienstplanung einfach gemacht – Taktly</title>
+  <meta name="description" content="Taktly: Schichtplanung und Zeiterfassung für Gastronomie, Handel und Pflege.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="img/logo.svg" width="160" height="48" alt="Taktly – zur Startseite"></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+        <li><a href="index.html" aria-current="page">Start</a></li>
+        <li><a href="produkt.html">Produkt</a></li>
+        <li><a href="preise.html">Preise</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="warenkorb.html">Warenkorb <span class="cart-count" id="cart-count" aria-hidden="true">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div id="global-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <main id="main" tabindex="-1">
+
+    <div class="hero">
+      <div class="wrap">
+        <div>
+        <h1>Dienstplan in 10 Minuten statt 5 Stunden</h1>
+        <p>Taktly ist die einfache Software für Schichtplanung und Zeiterfassung, rechtssicher und direkt auf dem Handy Ihres Teams.</p>
+        <div class="btn-row">
+          <a class="btn" href="preise.html">Tarife ansehen</a>
+          <a class="btn btn-secondary" href="produkt.html">Funktionen entdecken</a>
+        </div>
+        </div>
+        <img class="hero-img" src="img/illustration-dienstplan.svg" width="560" height="400"
+          alt="Illustration: Wochendienstplan eines Cafés mit farbigen Schichtbalken für vier Mitarbeitende, daneben ein Smartphone mit den eigenen Schichten und der Meldung „Schichttausch angenommen“.">
+      </div>
+    </div>
+    <div class="wrap">
+      <h2>Für wen ist Taktly?</h2>
+      <p>Für Betriebe mit 5 bis 150 Mitarbeitenden, die in Schichten arbeiten: Gastronomie, Einzelhandel, Pflegedienste, Fitnessstudios und Event-Agenturen.</p>
+      <div class="grid">
+        <section class="card">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-plan"></use></svg>
+          <h3>Planen per Drag &amp; Drop</h3>
+          <p>Schichten verschieben, Vorlagen speichern, mehrere Standorte im Blick behalten.</p>
+        </section>
+        <section class="card">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-shield"></use></svg>
+          <h3>Arbeitszeitgesetz eingebaut</h3>
+          <p>Ruhezeiten und Höchstarbeitszeiten werden automatisch geprüft.</p>
+        </section>
+        <section class="card">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-app"></use></svg>
+          <h3>App für das ganze Team</h3>
+          <p>Schichten tauschen, Urlaub beantragen und ein- und ausstempeln am Smartphone.</p>
+        </section>
+      </div>
+      <p><a href="produkt.html">Alle Funktionen im Überblick</a></p>
+
+      <section class="split" aria-labelledby="paper-title">
+        <figure>
+          <img src="img/foto-kalender-800.jpg" srcset="img/foto-kalender-800.jpg 800w, img/foto-kalender-1600.jpg 1600w" sizes="(min-width: 52rem) 50vw, 100vw"
+            width="800" height="533" loading="lazy"
+            alt="Ein Wandkalender aus Papier liegt auf einem Holztisch, eine rote Pinnnadel steckt in einem Kalendertag. Daneben liegen eine Klammer, eine Büroklammer in Form einer Karotte, ein Kugelschreiber und ein Notizbuch.">
+          <figcaption>Foto: Towfiqu barbhuiya, <a href="https://www.pexels.com/photo/drawing-pin-on-calendar-11333728/">Pexels</a> (Pexels-Lizenz)</figcaption>
+        </figure>
+        <div>
+          <h2 id="paper-title">Schluss mit Papierkalender und Gruppenchat</h2>
+          <p>Viele Betriebe planen ihre Schichten noch mit Kalender, Zettel und Nachrichten an das ganze Team. Jede Änderung bedeutet Telefonate, durchgestrichene Einträge und die Frage, ob alle Bescheid wissen.</p>
+          <p>Mit Taktly steht der Dienstplan an einem Ort. Änderungen kommen sofort als Nachricht auf dem Smartphone an, und niemand muss mehr Fotos von Zetteln verschicken.</p>
+          <p><a class="btn" href="preise.html">14 Tage kostenlos testen</a></p>
+        </div>
+      </section>
+
+      <h2 id="newsletter-title">Newsletter</h2>
+      <p>Einmal im Monat: neue Funktionen und Tipps zur Dienstplanung. Abmeldung jederzeit möglich.</p>
+      <form id="newsletter-form" novalidate aria-labelledby="newsletter-title">
+        <div class="field">
+          <label for="nl-email">E-Mail-Adresse <span class="req">(Pflichtfeld)</span></label>
+          <input type="email" id="nl-email" name="email" autocomplete="email" data-required="Bitte geben Sie Ihre E-Mail-Adresse ein.">
+        </div>
+        <div class="check">
+          <input type="checkbox" id="nl-consent" data-required="Bitte bestätigen Sie die Einwilligung.">
+          <label for="nl-consent">Ich möchte den Newsletter erhalten und willige in die Verarbeitung meiner E-Mail-Adresse zu diesem Zweck ein. Die Einwilligung kann ich jederzeit widerrufen. Details in der <a href="datenschutz.html#newsletter">Datenschutzerklärung</a>.</label>
+        </div>
+        <button type="submit">Anmelden</button>
+      </form>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Rechtliches">
+        <ul>
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+        <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+        <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+        <li><button type="button" class="btn-link" id="open-cookie-settings">Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p>© 2026 Taktly Software GmbH, Musterstraße 12/3, 1070 Wien, Österreich</p>
+      <p>Fiktives Unternehmen – erstellt im Rahmen einer Lehrveranstaltung an der TU Wien. Alle Bestellvorgänge sind simuliert.</p>
+    </div>
+  </footer>
+</body>
+</html>
